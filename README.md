@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+# Aniwave
 # ANIWAVE — React anime streaming UI
 
 A responsive React + Vite front-end concept inspired by the supplied anime-site screenshots. It includes a landing page, searchable anime cards, a watch page with an episode list, demo player state, and a saved list.
@@ -31,6 +31,4 @@ npm run preview
 ## Before using as a real streaming service
 
 This is a front-end prototype. The play button demonstrates the player state but does not stream actual video. Connect a video player to content you own or are licensed to distribute, and add a backend for accounts, episode metadata, search, and persistent watchlists. Poster images currently use remote image URLs and need an internet connection.
-=======
 # Aniwave
->>>>>>> 5d2849057f212e9f42cf50a426a06db0988b04a9
